@@ -21,7 +21,7 @@ Keywords: AI agent oversight · AI remonstrance · Muse space beach skin · Muse
 | ![Real space header screenshot](assets/screenshots/home-hero.jpg) | ![Redacted checklist screenshot](assets/screenshots/checklist-redacted.jpg) |
 | Telescope for distance, magnifying glass for detail | Every item carries last-check time and evidence pointers |
 
-## Selling points
+## Value
 
 **Useful** — delegating judgment must not delegate sovereignty. The real risk is not one mistake but slow erosion: red lines reinterpreted, filtered-out items vanishing silently, reports reduced to hearsay. Wei Zheng Watch turns five erosion types into an auditable checklist.
 
