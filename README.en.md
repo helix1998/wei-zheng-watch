@@ -65,3 +65,7 @@ Keywords: AI agent oversight · AI remonstrance · Muse space beach skin · Muse
 - License: [AGPL-3.0](LICENSE) for code/templates; CC BY-NC-SA 4.0 for docs/design. See [TRADEMARK.md](TRADEMARK.md) and [NOTICE](NOTICE).
 
 Created by Tan (@helix1998) — Wei Zheng Watch
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/wei-zheng-watch&type=Date)](https://star-history.com/#helix1998/wei-zheng-watch&Date)

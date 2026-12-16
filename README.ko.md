@@ -65,3 +65,7 @@
 - 라이선스: 코드/템플릿 [AGPL-3.0](LICENSE), 문서/디자인 CC BY-NC-SA 4.0. [TRADEMARK.md](TRADEMARK.md), [NOTICE](NOTICE) 참조.
 
 Created by Tan (@helix1998) — Wei Zheng Watch
+
+## 스타 히스토리
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/wei-zheng-watch&type=Date)](https://star-history.com/#helix1998/wei-zheng-watch&Date)

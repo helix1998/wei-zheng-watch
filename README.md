@@ -75,3 +75,7 @@
 代码与模板：[AGPL-3.0](LICENSE)。文档与自有设计材料（docs/、assets/）：CC BY-NC-SA 4.0。项目名与标识见 [TRADEMARK.md](TRADEMARK.md)，署名要求见 [NOTICE](NOTICE)。
 
 Created by Tan (@helix1998) — Wei Zheng Watch（电子魏征 · 监督进谏）
+
+## 星标增长
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/wei-zheng-watch&type=Date)](https://star-history.com/#helix1998/wei-zheng-watch&Date)
