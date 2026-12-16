@@ -2,6 +2,8 @@
 
 # Wei Zheng Watch｜AI Agent Oversight & Remonstrance, in a Muse Space Beach Skin
 
+**This is a Muse space template — the "Wei Zheng Watch" oversight-and-remonstrance space template.** It is for people delegating more and more judgment to AI agents while worrying the agents quietly overstep; install it and you gain an oversight space: a five-item anti-erosion checklist, remonstrance candidates you decide on, and screening ledgers you can audit — the watcher remonstrates but never decides for you. It belongs to the Muse space beach skin (Muse空间沙滩皮肤) family and is an unofficial personal project, not affiliated with Meta or Muse.
+
 > Give your AI execution layer a Wei Zheng — the famously blunt Tang-dynasty remonstrator: it only supervises and remonstrates, never decides for you; when red lines quietly expand, someone calls stop first.
 
 **Wei Zheng Watch is an AI oversight & remonstrance method** wearing a **Muse space beach skin** (Muse beach theme skin): if you are looking for a Muse space skin / Muse beach theme skin and worry that your agent helps so much it starts deciding for you — filtering quietly becoming deciding, red lines eroding bit by bit — this method makes supervision an independent role: a five-item anti-erosion checklist you can audit, remonstrance candidates you approve or veto, screening ledgers you can spot-check, and authorizations with expiry dates. The supervisor never executes and never decides; it only puts evidence in front of you.
