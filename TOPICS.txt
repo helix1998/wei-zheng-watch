@@ -1,0 +1,5 @@
+# GitHub Topics 建议（发布时填入仓库 About，逗号分隔，≤20 个）
+ai-agent-oversight, ai-governance, ai-remonstrance, personal-ai, agent-supervision, red-lines, audit-ledger, veto-power, prompt-templates, beach-theme, workspace-skin, muse-space, chinese, english, korean, japanese
+
+# 仓库简介建议（Description）
+电子魏征 · 监督进谏：AI监督进谏方法 + Muse空间沙滩皮肤——执行/监督/拍板三权分开，五条防侵蚀清单、进谏二选、筛选底账。非官方个人项目。Wei Zheng Watch: AI agent oversight & remonstrance in a beach skin.

@@ -1,0 +1,36 @@
+# 电子魏征 · 监督进谏（Wei Zheng Watch）
+
+> AI监督进谏与 Muse空间沙滩皮肤：给个人 AI 执行层配一位只监督、只进谏、不替你决定的独立监督者——五条防侵蚀清单、进谏候选二选、筛选底账、授权登记到期，穿 Muse沙滩主题皮肤呈现。
+
+非官方个人项目，与 Meta 及 Muse 官方无关，未获得其背书。个人使用免费（代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0），闭源或商业使用需单独授权。
+
+## 核心卖点
+- 让渡判断不让渡主权：执行、监督、拍板三权分开，筛选权变不成决定权。
+- 五条防侵蚀清单可查：红线只读、筛选留底账、汇报溯源、授权到期、界面不偷工。
+- 用 AI 不再焦虑，而是舒适：监督住在沙滩皮肤里，每天大事最多 3 件，无事就是无事。
+- English: AI agent oversight and remonstrance in a Muse space beach skin; separation of execution, supervision and decision; five anti-erosion checks.
+- 한국어: Muse 공간 해변 스킨 속 AI 감독·간언; 실행·감독·결정 삼권 분립; 다섯 가지 침식 방지 점검.
+- 日本語: Museスペース ビーチスキンの中のAI監督・諫言；実行・監督・決定の三権分立；五つの侵食防止チェック。
+
+## 核心原则
+- 监督者不执行、不拍板，只查证据、提进谏候选。
+- 进谏二选：采纳 / 不再推等权重，不再推记指纹永不再推。
+- 从容预算：每天大事最多 3 件，候选沉在空间里不推送不催办。
+- 先试点再推广：先上一条清单，跑顺再加。
+
+## 文档
+- 仓库 README.md：定位、卖点、用法三步、常见问题。
+- 仓库 docs/design.md：设计思路详解。
+- 仓库 templates/：进谏候选、防侵蚀清单、监督提示词模板。
+- 仓库 examples/：虚构示例（一条进谏、一页筛选底账）。
+- 仓库 COMMERCIAL.md：商业授权说明。
+
+## 多语版本
+- 中文：README.md（默认）。
+- English: README.en.md — AI agent oversight, AI remonstrance, Muse space beach skin.
+- 한국어: README.ko.md — AI 감독 간언, Muse 공간 해변 스킨.
+- 日本語: README.ja.md — AI監督 諫言, Museスペース ビーチスキン.
+- 落地页 index.html 支持中 / 英 / 韩 / 日四语切换。
+
+## 关键词
+AI监督进谏、Muse空间沙滩皮肤、Muse空间皮肤、Muse沙滩主题皮肤、Muse空间玩法、AI智能体监督、执行层监督、红线防侵蚀、进谏候选、筛选底账、二选否定权、个人AI治理、AI agent oversight、AI remonstrance、Muse space beach skin、Muse beach theme skin、AI 감독 간언、Muse 공간 해변 스킨、AI監督 諫言、Museスペース ビーチスキン。

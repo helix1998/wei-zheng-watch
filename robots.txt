@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://helix1998.github.io/wei-zheng-watch/sitemap.xml
